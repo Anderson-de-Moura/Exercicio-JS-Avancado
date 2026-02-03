@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background-color: #1f2632;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  padding: 1rem;
+}
+
+.card {
+  background-color: #323a49;
+  color: #cee3e9;
+  max-width: 540px;
+  padding: 2.5rem 2rem 4rem;
+  border-radius: 15px;
+  text-align: center;
+  position: relative;
+}
+
+.advice-id {
+  color: #52ffa8;
+  letter-spacing: 3px;
+  font-size: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.advice-text {
+  font-size: 1.5rem;
+  line-height: 1.4;
+}
+
+.divider {
+  height: 1px;
+  background: #4f5d74;
+  margin: 2rem 0;
+}
+
+.dice-btn {
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background-color: #52ffa8;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.dice-btn:hover {
+  box-shadow: 0 0 30px #52ffa8;
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+  .advice-text {
+    font-size: 1.2rem;
+  }
+}
